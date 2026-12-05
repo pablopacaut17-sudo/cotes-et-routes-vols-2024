@@ -1,10 +1,12 @@
 {
  "annee": 2024,
- "jours_faits": 86,
- "jours_a_faire": 280,
- "jours_abandonnes": [],
+ "jours_faits": 89,
+ "jours_a_faire": 276,
+ "jours_abandonnes": [
+  "2024-03-22"
+ ],
  "jours_sans_publication": 0,
- "taille_mo": 198.9,
- "dernier": "2024-03-27",
- "maj": "2026-12-05 11:20"
+ "taille_mo": 206.3,
+ "dernier": "2024-03-30",
+ "maj": "2026-12-05 11:24"
 }
